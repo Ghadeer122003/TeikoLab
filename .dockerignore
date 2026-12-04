@@ -1,0 +1,38 @@
+# Version control
+.git
+.gitignore
+
+# Secrets / local env
+.env
+.env.*
+.venv
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Streamlit local config/secrets
+.streamlit/secrets.toml
+
+# Docker / build tooling (not needed inside the image)
+Dockerfile
+.dockerignore
+Makefile
+
+# Docs
+README.md
+
+# Generated outputs (keep logo.png, which the dashboard uses)
+boxplot.png
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+*.swp
